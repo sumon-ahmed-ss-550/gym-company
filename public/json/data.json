@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Strength Training",
+    "category": "Muscle Building",
+    "trainer": "Trainer 1",
+    "duration": "1 Month",
+    "price": 1200,
+    "image": "gym1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Cardio Training",
+    "category": "Weight Loss",
+    "trainer": "Trainer 2",
+    "duration": "1 Month",
+    "price": 1000,
+    "image": "gym2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Yoga Session",
+    "category": "Flexibility",
+    "trainer": "Trainer 3",
+    "duration": "1 Month",
+    "price": 900,
+    "image": "gym3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Crossfit",
+    "category": "Fitness",
+    "trainer": "Trainer 4",
+    "duration": "1 Month",
+    "price": 1300,
+    "image": "gym4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Body Building",
+    "category": "Muscle",
+    "trainer": "Trainer 5",
+    "duration": "1 Month",
+    "price": 1500,
+    "image": "gym5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "HIIT Workout",
+    "category": "Fat Burn",
+    "trainer": "Trainer 6",
+    "duration": "1 Month",
+    "price": 1100,
+    "image": "gym6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Zumba Dance",
+    "category": "Dance",
+    "trainer": "Trainer 7",
+    "duration": "1 Month",
+    "price": 1000,
+    "image": "gym7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Power Lifting",
+    "category": "Strength",
+    "trainer": "Trainer 8",
+    "duration": "1 Month",
+    "price": 1400,
+    "image": "gym8.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Pilates",
+    "category": "Fitness",
+    "trainer": "Trainer 9",
+    "duration": "1 Month",
+    "price": 950,
+    "image": "gym9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Weight Loss",
+    "category": "Fat Burn",
+    "trainer": "Trainer 10",
+    "duration": "1 Month",
+    "price": 1200,
+    "image": "gym10.jpg"
+  },
+
+  {
+    "id": 11,
+    "name": "Functional Training",
+    "category": "Fitness",
+    "trainer": "Trainer 11",
+    "duration": "1 Month",
+    "price": 1100,
+    "image": "gym11.jpg"
+  },
+
+  {
+    "id": 12,
+    "name": "Muscle Gain",
+    "category": "Bodybuilding",
+    "trainer": "Trainer 12",
+    "duration": "1 Month",
+    "price": 1300,
+    "image": "gym12.jpg"
+  },
+
+  {
+    "id": 13,
+    "name": "Core Workout",
+    "category": "Fitness",
+    "trainer": "Trainer 13",
+    "duration": "1 Month",
+    "price": 900,
+    "image": "gym13.jpg"
+  },
+
+  {
+    "id": 14,
+    "name": "Abs Training",
+    "category": "Core",
+    "trainer": "Trainer 14",
+    "duration": "1 Month",
+    "price": 1000,
+    "image": "gym14.jpg"
+  },
+
+  {
+    "id": 15,
+    "name": "Back Workout",
+    "category": "Muscle",
+    "trainer": "Trainer 15",
+    "duration": "1 Month",
+    "price": 1100,
+    "image": "gym15.jpg"
+  }
+]
